@@ -1,6 +1,6 @@
 <div align="center">
 
-## 🍚 동국대학교의 학식과 주변 식당 정보를 알려줄 수 있는 iOS 앱 🍱
+## 🍚 (썸네일만들거에욤)
 
 </div>
 
@@ -16,7 +16,7 @@
 - [브랜치 전략](https://github.com/deslog/DongSik-e/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
 - [커밋 스타일 가이드](https://github.com/deslog/DongSik-e/wiki/%EC%BB%A4%EB%B0%8B-%EC%8A%A4%ED%83%80%EC%9D%BC-%EA%B0%80%EC%9D%B4%EB%93%9C)
 - [코딩 컨벤션 가이드](https://github.com/deslog/DongSik-e/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98-%EA%B0%80%EC%9D%B4%EB%93%9C)
-- [폴더구조]
+- [폴더구조](https://github.com/deslog/DongSik-e/wiki/%ED%8F%B4%EB%8D%94-%EA%B5%AC%EC%A1%B0)
 
 ## 🔖 동식이를 만들며..
 | Note | Link | Note | Link |

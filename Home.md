@@ -30,3 +30,11 @@
 
 | Day | Link | Day | Link | Day | Link | Day | Link |
 |--|--|--|--|--|--|--|--|
+
+<br>
+<br>
+<br>
+
+| wiki 참고 레퍼런스 | [EarthValley80](https://github.com/DeveloperAcademy-POSTECH/MacC-Team-EarthValley80/wiki)|
+|--|--|
+

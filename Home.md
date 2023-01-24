@@ -22,7 +22,7 @@
 ## 🔖 동식이를 만들며..
 | Note | Link | Note | Link |
 |--|--|--|--|
-| 동식이 기획 notion | [📚](https://www.notion.so/4faf8621c9074d71a591737b4ab77c39) | 동식이 Figma | [🎨](https://www.figma.com/file/9185GrFmsjG3Bhysj0Oynd/%EB%8F%99%EA%B5%AD%EB%8C%80-%ED%95%99%EC%8B%9D%EC%95%B1?node-id=0%3A1) |
+| 동식이 기획 notion | [📚](https://desert-opossum-095.notion.site/4faf8621c9074d71a591737b4ab77c39) | 동식이 Figma | [🎨](https://www.figma.com/file/9185GrFmsjG3Bhysj0Oynd/%EB%8F%99%EA%B5%AD%EB%8C%80-%ED%95%99%EC%8B%9D%EC%95%B1?node-id=0%3A1) |
 
 <br>
 

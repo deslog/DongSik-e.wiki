@@ -13,7 +13,7 @@
 동국대학교 학생들을 타겟으로 합니다.
 
 ## 💁🏻 DongSik-e Repo Rules
-- [브랜치 전략]
+- [브랜치 전략](https://github.com/deslog/DongSik-e/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
 - [커밋 스타일 가이드]
 - [코딩 컨벤션 가이드]
 - [폴더구조]

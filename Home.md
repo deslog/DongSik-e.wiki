@@ -32,7 +32,7 @@
 
 | Day | Link | Day | Link | Day | Link | Day | Link |
 |--|--|--|--|--|--|--|--|
-
+| 230126 | [🥔](https://didu-story.tistory.com/387)|230127|[🥔](https://didu-story.tistory.com/388)|
 <br>
 <br>
 <br>
